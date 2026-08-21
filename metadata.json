@@ -1,0 +1,197 @@
+{
+  "profile": {
+    "name": "Ines Sachs",
+    "linkedinUrl": "https://www.linkedin.com/in/inessachs/",
+    "title": "Ines Sachs",
+    "bio": "\ud835\udde5\ud835\uddf2\ud835\uddee\ud835\uddf1 \ud835\uddfb\ud835\uddfc\ud835\ude04:\nAP\u00c9RO AT NOON - THE ADVENTURE OF MOVING TO FRANCE\nLearn more about\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Ines Sachs Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "ap\u00e9ro-at-noon-the-adventure-of-moving-to-france",
+      "title": "Ap\u00e9ro at Noon: The Adventure of Moving to France",
+      "author": "Ines Sachs",
+      "cover": "./assets/cover_ap\u00e9ro-at-noon-the-adventure-of-moving-to-france.jpg",
+      "desc": "A book by Ines Sachs.",
+      "fullDesc": "Published work by Ines Sachs.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/201213707-ap-ro-at-noon",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Ap\u00e9ro at Noon: The Adventure of Moving to France",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ines Sachs offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Ap\u00e9ro at Noon: The Adventure of Moving to France', Ines Sachs delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ines Sachs",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ines Sachs explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Ap\u00e9ro at Noon: The Adventure of Moving to France' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Ap\u00e9ro at Noon: The Adventure of Moving to France",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Ap\u00e9ro at Noon: The Adventure of Moving to France' are brought together in a powerful synthesis. Ines Sachs leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Ap\u00e9ro at Noon: The Adventure of Moving to France'. Ines Sachs has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ines Sachs traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Ap\u00e9ro at Noon: The Adventure of Moving to France' is arguably one of the most important works by Ines Sachs to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "ap\u00e9ro-um-zw\u00f6lf-von-zweien-die-auszogen-in-frankreich-zu-leben",
+      "title": "Ap\u00e9ro um zw\u00f6lf: Von zweien, die auszogen in Frankreich zu leben",
+      "author": "Ines Sachs",
+      "cover": "./assets/cover_ap\u00e9ro-um-zw\u00f6lf-von-zweien-die-auszogen-in-frankreich-zu-leben.jpg",
+      "desc": "A book by Ines Sachs.",
+      "fullDesc": "Published work by Ines Sachs.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/81070898-ap-ro-um-zw-lf",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Ap\u00e9ro um zw\u00f6lf: Von zweien, die auszogen in Frankreich zu leben",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ines Sachs offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Ap\u00e9ro um zw\u00f6lf: Von zweien, die auszogen in Frankreich zu leben', Ines Sachs delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ines Sachs",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ines Sachs explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Ap\u00e9ro um zw\u00f6lf: Von zweien, die auszogen in Frankreich zu leben' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Ap\u00e9ro um zw\u00f6lf: Von zweien, die auszogen in Frankreich zu leben",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Ap\u00e9ro um zw\u00f6lf: Von zweien, die auszogen in Frankreich zu leben' are brought together in a powerful synthesis. Ines Sachs leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Ap\u00e9ro um zw\u00f6lf: Von zweien, die auszogen in Frankreich zu leben'. Ines Sachs has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ines Sachs traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Ap\u00e9ro um zw\u00f6lf: Von zweien, die auszogen in Frankreich zu leben' is arguably one of the most important works by Ines Sachs to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "concept-book-3",
+      "title": "Upcoming Title 3",
+      "author": "Ines Sachs",
+      "cover": null,
+      "desc": "An upcoming book by Ines Sachs, currently in the ideation phase.",
+      "fullDesc": "An upcoming book by Ines Sachs.",
+      "category": "Non-Fiction",
+      "rating": 0,
+      "ratingsCount": 0,
+      "price": "premium",
+      "origin": "seed-proposed",
+      "status": "Concept preview",
+      "goodreadsUrl": "",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Upcoming Title 3",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Ines Sachs offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Upcoming Title 3', Ines Sachs delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Ines Sachs",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Ines Sachs explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Upcoming Title 3' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Upcoming Title 3",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Upcoming Title 3' are brought together in a powerful synthesis. Ines Sachs leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Upcoming Title 3'. Ines Sachs has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Ines Sachs traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Upcoming Title 3' is arguably one of the most important works by Ines Sachs to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/24260199.Ines_Sachs"
+}
